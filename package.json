@@ -30,7 +30,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/react-transition-group": "^4.4.12",
     "@vitejs/plugin-react": "^6.0.2",
-    "sass-embedded": "^1.100.0",
+    "sass-embedded": "^1.109.0",
     "typescript": "5.7.2",
     "vite": "8.3.7"
   }
